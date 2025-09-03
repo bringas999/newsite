@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Claim free Stake.us bonus codes and exclusive rewards. Sign up today with our referral link and unlock special promos.">
+  <meta name="keywords" content="Stake.us bonus, Stake.us codes, Stake.us referral, free Stake bonus, crypto casino bonus">
+  <title>Stake.us Bonus Codes & Referral Rewards</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white font-sans">
+  <header class="bg-gradient-to-r from-purple-600 to-blue-500 p-6 text-center shadow-lg">
+    <h1 class="text-3xl md:text-4xl font-bold">🎁 Claim Your Stake.us Bonus</h1>
+    <p class="mt-2 text-lg">Exclusive referral code & bonus drops updated regularly</p>
+  </header>
+
+  <main class="max-w-3xl mx-auto p-6 text-center">
+    <section class="my-10">
+      <h2 class="text-2xl font-semibold mb-4">How to Claim Your Bonus</h2>
+      <ol class="text-left list-decimal list-inside space-y-2">
+        <li>Click the button below to visit <strong>Stake.us</strong>.</li>
+        <li>Register a new account using our exclusive referral link.</li>
+        <li>Enjoy free bonus credits and unlock exclusive promos.</li>
+      </ol>
+      <a href="https://stake.us/?offer=oneforall&c=t4foAaMl" 
+         class="mt-6 inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-xl shadow-lg transition">
+        🚀 Claim Bonus Now
+      </a>
+    </section>
+
+    <section class="my-12">
+      <h2 class="text-2xl font-semibold mb-4">Why Join Stake.us?</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-4 bg-gray-800 rounded-xl shadow">
+          <h3 class="font-bold text-lg">🎮 Fun Games</h3>
+          <p>Play Plinko, Crash, Slots & more with daily rewards.</p>
+        </div>
+        <div class="p-4 bg-gray-800 rounded-xl shadow">
+          <h3 class="font-bold text-lg">💰 Free Bonuses</h3>
+          <p>Get daily bonus drops & extra credits with referral codes.</p>
+        </div>
+        <div class="p-4 bg-gray-800 rounded-xl shadow">
+          <h3 class="font-bold text-lg">🌎 Play Anywhere</h3>
+          <p>Stake.us works across the U.S. with sweepstakes-style credits.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="my-12">
+      <h2 class="text-2xl font-semibold mb-4">FAQ</h2>
+      <details class="bg-gray-800 p-4 rounded-xl mb-4">
+        <summary class="font-semibold cursor-pointer">Is Stake.us legal in the US?</summary>
+        <p class="mt-2">Yes! Stake.us operates under sweepstakes model and is available in most states.</p>
+      </details>
+      <details class="bg-gray-800 p-4 rounded-xl mb-4">
+        <summary class="font-semibold cursor-pointer">How often are bonus codes released?</summary>
+        <p class="mt-2">Codes and promotions are updated weekly. Check back often!</p>
+      </details>
+      <details class="bg-gray-800 p-4 rounded-xl">
+        <summary class="font-semibold cursor-pointer">Can I use multiple referral codes?</summary>
+        <p class="mt-2">No, only one referral code can be applied per account at signup.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="bg-gray-800 text-gray-400 p-6 text-center">
+    <p>&copy; 2025 Stake Bonus Hub | Not affiliated with Stake.us</p>
+  </footer>
+</body>
+</html>
